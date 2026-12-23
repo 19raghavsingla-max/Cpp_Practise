@@ -1,4 +1,5 @@
 # Ignore log files
+*.exe
 *.log
 
 # Ignore node modules directory
@@ -15,5 +16,4 @@ Thumbs.db
 *.tmp
 !important.tmp
 
-*.exe
 
