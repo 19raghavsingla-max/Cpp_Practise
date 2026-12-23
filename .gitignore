@@ -14,3 +14,6 @@ Thumbs.db
 # Ignore all .tmp files except important.tmp
 *.tmp
 !important.tmp
+
+*.exe
+
